@@ -1,0 +1,37 @@
+AI Task Manager - End User License (AS-IS)
+Copyright (c) 2026 kiranholdings llc. All rights reserved.
+
+DRAFT: this text has not been reviewed by a lawyer.
+
+1. Grant
+   You may download, clone and run AI Task Manager (the "Software") exactly as it is
+   published (AS-IS), for your own use, on computers you control.
+
+2. Limits of use
+   a. One user: the Software may be used by one person only.
+   b. Three projects: no more than three projects may be active in the Software at a time.
+
+3. What you may not do
+   a. Modify, adapt, translate or create derivative works of the Software.
+   b. Redistribute, sublicense, sell, rent, lease or host the Software for others.
+   c. Remove or alter copyright, license or attribution notices.
+   d. Reverse engineer the Software, except where the law allows it despite this restriction.
+   e. Use the Software to build a competing product or service.
+
+4. Ownership
+   The Software is licensed, not sold. All rights not granted here are reserved by the
+   copyright holder.
+
+5. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NON-INFRINGEMENT.
+
+6. Limitation of liability
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+   IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+7. Termination
+   This license ends automatically if you break any of its terms. Then you must stop using
+   the Software and delete all copies.

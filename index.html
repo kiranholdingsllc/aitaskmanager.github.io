@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Task Manager: a board your AI agents work from</title>
+<meta name="description" content="Add a requirement, and an AI agent plans it, builds it in its own git worktree, tests it and hands it back for your review.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-repo="kirantalapaku/aitaskmanager.github.io">
+<a class="skip" href="#download">Skip to download</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"></span>AI Task Manager</a>
+    <nav aria-label="Site">
+      <a href="#how">How it works</a>
+      <a href="#download">Download</a>
+      <a href="#license">License</a>
+      <a class="pill" href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest">Latest release</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Plan it. Let the agent build it. You approve it.</h1>
+        <p class="lead">A board for AI work. Add a requirement and an agent plans it, builds it in its own git worktree, tests it and hands it back. Nothing merges until you say so.</p>
+        <div class="install" role="group" aria-label="Install command">
+          <code id="cmd">curl -fsSL https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest/download/install.sh | sh</code>
+          <button type="button" id="copy">Copy</button>
+        </div>
+        <p class="small">Linux and macOS, Intel and arm64. Run it again to upgrade; your data is kept.</p>
+        <p class="actions"><a class="button" href="#download">Download</a><a class="link" href="#how">See how it works</a></p>
+      </div>
+      <figure class="frame hero-shot">
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i></div>
+        <img src="help/04-board.png" alt="The board: requirements move from Define through Plan, Dev Complete and Review Required to Merged" width="1280" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <section class="facts">
+    <div class="wrap facts-grid">
+      <div><h2>One worktree per requirement</h2><p>Each requirement gets its own git worktree and branch, so agents never step on each other or on your main branch.</p></div>
+      <div><h2>You review, then it merges</h2><p>Try the work with Run app, write review notes with screenshots, and send it back or approve it.</p></div>
+      <div><h2>Works with your agent</h2><p>Claude, Codex, Cursor, Gemini and Antigravity. The app writes the MCP configuration each one needs.</p></div>
+    </div>
+  </section>
+
+  <section id="how" class="how">
+    <div class="wrap">
+      <h2 class="section">How it works</h2>
+      <ol class="steps">
+        <li>
+          <div class="text"><h3><span class="n">1</span>Install and sign in</h3>
+          <p>Run the install command and open the app. The first account you create owns the installation.</p></div>
+          <figure class="frame"><img src="help/01-sign-in.png" alt="The sign-in page" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">2</span>Create a project</h3>
+          <p>Name it and point it at a folder or git repository. If the folder does not exist, the app creates it.</p></div>
+          <figure class="frame"><img src="help/02-new-project.png" alt="The New project form" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">3</span>Connect an agent</h3>
+          <p>In App setup, add the agent you use and the path of its program. Default arguments are filled in for you.</p></div>
+          <figure class="frame"><img src="help/03-agents.png" alt="Agent programs in the app setup" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">4</span>Add a requirement</h3>
+          <p>Describe what you want in Define, not how to build it.</p></div>
+          <figure class="frame"><img src="help/04-board.png" alt="The board with requirements in several columns" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">5</span>Plan and build</h3>
+          <p>Move it to Plan. The agent breaks it into sub tasks, builds in a worktree and marks it Review Required when it is built and tested.</p></div>
+          <figure class="frame"><img src="help/05-requirement.png" alt="A requirement with its plan and tabs" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">6</span>Review, run and merge</h3>
+          <p>Use Run app to start the work in a terminal and try it. Rejected work goes back to the agent with your notes. Approve it and the agent raises the pull request.</p></div>
+          <figure class="frame"><img src="help/06-review.png" alt="The Run app tab of a requirement in review" loading="lazy" width="1280" height="800"></figure>
+        </li>
+        <li>
+          <div class="text"><h3><span class="n">7</span>Work across projects</h3>
+          <p>The Projects page shows each project's progress, running work and worktrees on one card.</p></div>
+          <figure class="frame"><img src="help/07-projects.png" alt="The Projects page with one card per project" loading="lazy" width="1280" height="800"></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="download" class="download">
+    <div class="wrap">
+      <h2 class="section">Download</h2>
+      <p class="sub" id="latest-line">Latest release <a href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest">on GitHub</a>.</p>
+      <ul id="assets" class="tiles">
+        <li><a href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest"><strong>Linux</strong><span>Intel / AMD 64-bit</span></a></li>
+        <li><a href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest"><strong>Linux</strong><span>arm64</span></a></li>
+        <li><a href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest"><strong>macOS</strong><span>Intel</span></a></li>
+        <li><a href="https://github.com/kirantalapaku/aitaskmanager.github.io/releases/latest"><strong>macOS</strong><span>Apple silicon</span></a></li>
+      </ul>
+      <p class="small">The installer checks every download against the release checksums before it installs anything.</p>
+      <h3 class="older">Earlier releases</h3>
+      <ul id="release-list" class="releases"><li class="muted">Loading releases...</li></ul>
+    </div>
+  </section>
+
+  <section id="license" class="licence">
+    <div class="wrap">
+      <h2 class="section">License</h2>
+      <div class="terms">
+        <div><strong>Use as is</strong><span>Clone it and run it exactly as published.</span></div>
+        <div><strong>One user</strong><span>For one person.</span></div>
+        <div><strong>Three projects</strong><span>Up to three active at a time.</span></div>
+        <div><strong>No changes or resale</strong><span>No modifying, redistributing or hosting for others.</span></div>
+      </div>
+      <p><a href="LICENSE.txt">Read the full license</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 kiranholdings llc. Provided as is, without warranty.</div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
